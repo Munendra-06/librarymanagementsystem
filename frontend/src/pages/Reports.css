@@ -1,0 +1,162 @@
+.reports {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reports h2 {
+  color: #2c3e50;
+  margin-bottom: 2rem;
+}
+
+.report-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.report-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.summary-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.summary-card p {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.report-table {
+  margin-top: 2rem;
+}
+
+.report-table h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table-container th,
+.table-container td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.table-container th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+  position: sticky;
+  top: 0;
+}
+
+.table-container tr:hover {
+  background-color: #f8f9fa;
+}
+
+.table-container tr:nth-child(even) {
+  background-color: #fdfdfd;
+}
+
+.status.available,
+.status.active {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.status.issued {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+.status.inactive {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.status.overdue {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.days.normal {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.days.due-soon {
+  color: #ffc107;
+  font-weight: 500;
+}
+
+.days.overdue {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.fine.has-fine {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.fine.no-fine {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 768px) {
+  .report-summary {
+    grid-template-columns: 1fr;
+  }
+  
+  .table-container table {
+    font-size: 0.875rem;
+  }
+  
+  .table-container th,
+  .table-container td {
+    padding: 0.5rem;
+  }
+  
+  .summary-card p {
+    font-size: 1.5rem;
+  }
+}
